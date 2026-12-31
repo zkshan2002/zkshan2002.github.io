@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Zikang Shan</title>
+    <meta name="author" content="Zikang Shan">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="hero">
+        <h1 class="name">Zikang Shan（单子康）</h1>
+        <p>
+          I am a third-year Ph.D. student at Peking University, advised by Prof. <a href="http://www.liweiwang-pku.com/">Liwei Wang</a>. I'm fortunate to also work closely with Prof. <a href="https://hanzhong-ml.github.io/">Han Zhong</a>. Currently, I am a research intern at Microsoft Research Asia, mentored by Dr. <a href="https://scholar.google.com/citations?user=b-LJkLQAAAAJ&amp;hl=en">Li Zhao</a>; prior to that, I was an LLM post-training algorithm intern at Qwen Business Unit. I received my Bachelor's degree from Peking University. During my undergraduate years, I was honored to be advised by Prof. Liwei Wang and Prof. <a href="https://hughw19.github.io/">He Wang</a>.
+        </p>
+        <p>
+          Please feel free to contact me if you want to discuss or collaborate!
+          Email: <span class="nowrap">shanzikang [at] stu.pku.edu [dot] cn</span>
+        </p>
+        <p class="hero-links">
+          <a href="https://scholar.google.com/citations?user=qBy4wKcAAAAJ&amp;hl=en">Google Scholar</a> &nbsp;|&nbsp;
+          <a href="https://dblp.org/pid/341/5335.html">DBLP</a> &nbsp;|&nbsp;
+          <a href="https://www.linkedin.com/in/zikang-shan-ab5489346/">LinkedIn</a> &nbsp;|&nbsp;
+          <a href="https://x.com/2k5han">X</a>
+        </p>
+      </header>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>News</h2>
+        </div>
+        <ul class="news-list">
+          <li class="news-item">
+            <span class="news-date">Dec 2026</span>
+            <span>Attended NeurIPS 2026 in Sydney.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">Dec 2026</span>
+            <span><a href="#PAC">Proximal Actor-Critic</a> available on arXiv.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">Nov 2026</span>
+            <span>Gave an invited talk at Shanghai University of Finance and Economics (<a href="files/sufe_2026_sparse_feedback.pdf">Slides</a>).</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">Oct 2026</span>
+            <span><a href="#Momentum">Momentum in RLVR</a> available on arXiv.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">Oct 2026</span>
+            <span>Joined Microsoft Research Asia as a research intern.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">Aug 2026</span>
+            <span>Joined Qwen Business Unit as an LLM post-training algorithm intern.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">Apr 2026</span>
+            <span><a href="#GenAC">Generative Actor-Critic</a> available on arXiv.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">Apr 2026</span>
+            <span><a href="#SHAPE">SHAPE</a> accepted to ACL 2026.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">Jul 2025</span>
+            <span>Attended ICML 2025 in Vancouver.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">May 2025</span>
+            <span><a href="#RTO">RTO</a> accepted to ICML 2025 (Spotlight).</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">Sep 2024</span>
+            <span>Joined Microsoft Research Asia as a research intern.</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Research <span class="section-note">(* equal contribution)</span></h2>
+          <a class="section-stat" href="https://scholar.google.com/citations?user=qBy4wKcAAAAJ&amp;hl=en">750+ Citations</a>
+        </div>
+        <p class="research-intro">
+          My research focuses on <strong>credit assignment</strong> in LLM reinforcement learning, studying how to attribute sparse outcome feedback to individual decisions over long horizons. I pursue simple, principled, and scalable algorithms that make policy learning not only more sample-efficient, but also more effective and generalizable.
+        </p>
+
+        <h3 class="subhead">Highlights</h3>
+
+        <div class="highlight-list">
+          <article class="highlight-card" id="PAC">
+            <div class="highlight-fig">
+              <img src="images/pac.png" alt="Proximal Actor-Critic mechanism">
+            </div>
+            <div class="highlight-body">
+              <div class="papertitle">Proximal Actor-Critic</div>
+              <div class="authors"><strong>Zikang Shan</strong>, Han Zhong, Xiaoyu Chen, Hangxing Wei, Li Zhao, Liwei Wang</div>
+              <div class="meta">
+                <em>Preprint, Dec 2026</em> &nbsp;&middot;&nbsp;
+                <a href="https://arxiv.org/abs/2612.10857">Paper</a>
+              </div>
+              <p class="summary">
+                Classical actor-critic methods address credit assignment with a learned value model, yet in LLM reinforcement learning critics are difficult to train reliably and thus fail to justify their cost. We identify two root causes and propose a pretraining-aligned objective and proximal regularization, learning a reliable critic without value pretraining. Our critic enables aggressive bootstrapping, which shapes distinct policy behavior with improved performance, generalization, and token efficiency, unlocking benefits well beyond sample efficiency.
+              </p>
+            </div>
+          </article>
+
+          <article class="highlight-card" id="RTO">
+            <div class="highlight-fig">
+              <img src="images/rto.png" alt="Reinforced Token Optimization formula">
+            </div>
+            <div class="highlight-body">
+              <div class="papertitle">DPO Meets PPO: Reinforced Token Optimization for RLHF</div>
+              <div class="authors">Han Zhong*, <strong>Zikang Shan</strong>*, Guhao Feng*, Wei Xiong, Xinle Cheng, Li Zhao, Di He, Jiang Bian, Liwei Wang</div>
+              <div class="meta">
+                <em>ICML 2025</em>, <span class="award">Spotlight</span> &nbsp;&middot;&nbsp;
+                <a href="https://proceedings.mlr.press/v267/zhong25b.html">Paper</a> &nbsp;|&nbsp;
+                <a href="https://github.com/zkshan2002/RTO">Code</a>
+              </div>
+              <p class="summary">
+                Reinforcement learning for LLM post-training often relies on sparse terminal feedback, which gives limited guidance for credit assignment across intermediate decisions. We show that DPO-style implicit reward models define optimal regularized values by construction. Using these value increments as token-level reward bonuses provides dense guidance without step-level annotations and improves sample efficiency and final performance.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="subhead subhead-spaced">Full Publications</h3>
+
+        <div class="pub-list">
+          <article class="pub-item">
+            <div class="pub-thumb">
+              <img src="images/pac.png" alt="Proximal Actor-Critic">
+            </div>
+            <div class="pub-body">
+              <div class="papertitle">Proximal Actor-Critic</div>
+              <div class="authors"><strong>Zikang Shan</strong>, Han Zhong, Xiaoyu Chen, Hangxing Wei, Li Zhao, Liwei Wang</div>
+              <div class="meta">
+                <em>Preprint, Dec 2026</em> &nbsp;&middot;&nbsp;
+                <a href="https://arxiv.org/abs/2612.10857">Paper</a>
+              </div>
+              <p class="summary">
+                With minimal changes to PPO, our pretraining-aligned, proximally regularized critic enables aggressive bootstrapping, which shapes distinct policy behavior with improved performance, generalization, and token efficiency, unlocking benefits well beyond sample efficiency.
+              </p>
+            </div>
+          </article>
+
+          <article class="pub-item" id="Momentum">
+            <div class="pub-thumb">
+              <img src="images/momentum.png" alt="Momentum in RLVR">
+            </div>
+            <div class="pub-body">
+              <div class="papertitle">When Does Momentum Help in Reinforcement Learning with Verifiable Rewards?</div>
+              <div class="authors">Kaifei Wang, <strong>Zikang Shan</strong>, Liwei Wang, Yinyu Ye, Han Zhong</div>
+              <div class="meta">
+                <em>Under review</em> &nbsp;&middot;&nbsp;
+                <a href="https://arxiv.org/abs/2610.20413">Paper</a>
+              </div>
+              <p class="summary">
+                We prove that under sampled policy gradients, fixed momentum yields gains that vanish faster than sampling noise as learning rates decrease, while properly scaled momentum preserves nonvanishing acceleration and improves both stability and performance in LLM RLVR.
+              </p>
+            </div>
+          </article>
+
+          <article class="pub-item" id="GenAC">
+            <div class="pub-thumb">
+              <img src="images/genac.png" alt="Generative Critics scaling">
+            </div>
+            <div class="pub-body">
+              <div class="papertitle">Bringing Value Models Back: Generative Critics for Value Modeling in LLM Reinforcement Learning</div>
+              <div class="authors"><strong>Zikang Shan</strong>, Han Zhong, Liwei Wang, Li Zhao</div>
+              <div class="meta">
+                <em>Under review</em> &nbsp;&middot;&nbsp;
+                <a href="https://arxiv.org/abs/2604.10701">Paper</a>
+              </div>
+              <p class="summary">
+                We find that standard discriminative critics are neither scalable nor robust, and propose generative critics with chain-of-thought reasoning and in-context conditioning to improve both value approximation and online RL.
+              </p>
+            </div>
+          </article>
+
+          <article class="pub-item" id="SHAPE">
+            <div class="pub-thumb">
+              <img src="images/shape.png" alt="SHAPE">
+            </div>
+            <div class="pub-body">
+              <div class="papertitle">SHAPE: Stage-aware Hierarchical Advantage via Potential Estimation for LLM Reasoning</div>
+              <div class="authors">Zhengyang Ai, <strong>Zikang Shan</strong>, Xiaodong Ai, Jingxian Tang, Hangkai Hu, Pinyan Lu</div>
+              <div class="meta">
+                <em>ACL 2026</em> &nbsp;&middot;&nbsp;
+                <a href="https://aclanthology.org/2026.acl-long.1114/">Paper</a>
+              </div>
+              <p class="summary">
+                We propose a model-free hierarchical credit-assignment method that scores chain-of-thought segments via potential estimation and redistributes credit within each segment by token entropy to improve reasoning performance and token efficiency.
+              </p>
+            </div>
+          </article>
+
+          <article class="pub-item">
+            <div class="pub-thumb">
+              <img src="images/rto.png" alt="Reinforced Token Optimization">
+            </div>
+            <div class="pub-body">
+              <div class="papertitle">DPO Meets PPO: Reinforced Token Optimization for RLHF</div>
+              <div class="authors">Han Zhong*, <strong>Zikang Shan</strong>*, Guhao Feng*, Wei Xiong, Xinle Cheng, Li Zhao, Di He, Jiang Bian, Liwei Wang</div>
+              <div class="meta">
+                <em>ICML 2025</em>, <span class="award">Spotlight</span> &nbsp;&middot;&nbsp;
+                <a href="https://proceedings.mlr.press/v267/zhong25b.html">Paper</a> &nbsp;|&nbsp;
+                <a href="https://github.com/zkshan2002/RTO">Code</a>
+              </div>
+              <p class="summary">
+                We show that DPO-style implicit reward models define optimal regularized values by construction, and use their token-level value increments as dense reward bonuses in PPO to improve sample efficiency and final performance.
+              </p>
+            </div>
+          </article>
+
+          <hr class="pub-divider">
+
+          <article class="pub-item">
+            <div class="pub-thumb">
+              <img src="images/unidexgrasp2.jpg" alt="UniDexGrasp++">
+            </div>
+            <div class="pub-body">
+              <div class="papertitle">UniDexGrasp++: Improving Dexterous Grasping Policy Learning via Geometry-Aware Curriculum and Iterative Generalist-Specialist Learning</div>
+              <div class="authors">Weikang Wan*, Haoran Geng*, Yun Liu, <strong>Zikang Shan</strong>, Li Yi, Yaodong Yang, He Wang</div>
+              <div class="meta">
+                <em>ICCV 2023</em>, <span class="award">Oral, Best Paper Finalist</span> &nbsp;&middot;&nbsp;
+                <a href="https://arxiv.org/abs/2304.00464">Paper</a> &nbsp;|&nbsp;
+                <a href="https://pku-epic.github.io/UniDexGrasp++/">Website</a> &nbsp;|&nbsp;
+                <a href="https://github.com/PKU-EPIC/UniDexGrasp2">Code</a>
+              </div>
+              <p class="summary">
+                We propose an object-agnostic learning method to train a universal vision-based policy for dexterous robotic grasping.
+              </p>
+            </div>
+          </article>
+
+          <article class="pub-item">
+            <div class="pub-thumb">
+              <img src="images/unidexgrasp.png" alt="UniDexGrasp">
+            </div>
+            <div class="pub-body">
+              <div class="papertitle">UniDexGrasp: Universal Robotic Dexterous Grasping via Learning Diverse Proposal Generation and Goal-Conditioned Policy</div>
+              <div class="authors">Yinzhen Xu*, Weikang Wan*, Jialiang Zhang*, Haoran Liu*, <strong>Zikang Shan</strong>, Hao Shen, Ruicheng Wang, Haoran Geng, Yijia Weng, Jiayi Chen, Tengyu Liu, Li Yi, He Wang</div>
+              <div class="meta">
+                <em>CVPR 2023</em> &nbsp;&middot;&nbsp;
+                <a href="https://arxiv.org/abs/2303.00938">Paper</a> &nbsp;|&nbsp;
+                <a href="https://pku-epic.github.io/UniDexGrasp/">Website</a> &nbsp;|&nbsp;
+                <a href="https://github.com/PKU-EPIC/UniDexGrasp">Code</a>
+              </div>
+              <p class="summary">
+                We learn universal dexterous grasping policies across diverse objects from realistic point-cloud observations.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Talks, Teaching &amp; Service</h2>
+        </div>
+        <div class="service-list">
+          <div class="service-item">
+            <span class="papertitle">Learning from Sparse Feedback: A Token-Level Perspective</span>
+            &nbsp;|&nbsp; <a href="files/sufe_2026_sparse_feedback.pdf">Slides</a>
+            <br>
+            <em>Invited Talk</em>, 1st Doctoral Forum on LLM Mechanism Research &nbsp;&middot;&nbsp; Shanghai University of Finance and Economics, Nov 2026
+          </div>
+          <div class="service-item">
+            <span class="papertitle">Reinforcement Learning: A Brief Introduction</span>
+            &nbsp;|&nbsp; Slides: <a href="files/pku_rl_intro_part1.pdf">Part I</a>, <a href="files/pku_rl_intro_part2.pdf">Part II</a>, <a href="files/pku_rl_intro_part3.pdf">Part III</a>
+            <br>
+            <em>Guest Lecturer</em>, Machine Learning Course (Fall 2025 &amp; Fall 2026) &nbsp;&middot;&nbsp; Peking University, Nov 2025 &amp; Nov&ndash;Dec 2026
+          </div>
+          <div class="service-item">
+            <span class="papertitle">Academic Service</span>
+            <br>
+            Reviewer: ICLR 2027
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        Design inspired by <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron's website</a> &middot; Hosted on <a href="https://pages.github.com/">GitHub Pages</a> &middot; Last updated Dec 2026.
+      </footer>
+    </main>
+    <script>
+      (() => {
+        const u = "https://homepage-visits.zkshan2002.workers.dev/p",
+          tz = Intl.DateTimeFormat().resolvedOptions().timeZone,
+          sc = () => Math.min(100, Math.round(((scrollY + innerHeight) / Math.max(1, document.documentElement.scrollHeight)) * 100));
+        let ms = 0;
+        const send = (e) => { ms = Math.max(ms, sc()); navigator.sendBeacon?.(u, JSON.stringify({ e, r: document.referrer, tz, t: Math.round(performance.now() / 1000), s: ms })); };
+        addEventListener("scroll", () => { ms = Math.max(ms, sc()); }, { passive: true });
+        send("view:" + document.visibilityState);
+        addEventListener("click", (ev) => { const a = ev.target.closest("a"); if (a) send("click:" + a.getAttribute("href")); });
+        addEventListener("visibilitychange", () => send(document.visibilityState));
+        addEventListener("pagehide", () => send("close"));
+      })();
+    </script>
+  </body>
+</html>
